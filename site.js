@@ -40,6 +40,10 @@ if(A)A.addEventListener("submit",e=>{e.preventDefault();
  if(o)o.q=q;else R.push({p,v,q});save();
  const a=document.createElement("a");a.href="request.html";a.textContent=M[L].see;$("#ok").replaceChildren(M[L].added+" ",a);
 });
+const V=$("#v");
+if(V){const b=$("#vp"),s=()=>b.classList.toggle("stop",V.paused);V.onplay=V.onpause=s;
+ b.onclick=()=>V.paused?V.play():V.pause();
+ if(matchMedia("(prefers-reduced-motion:reduce)").matches){V.autoplay=false;V.pause()}s()}
 const F=$("#f");
 if(F){
  $("#list").addEventListener("input",e=>{const i=e.target.dataset.i;if(i===undefined)return;if(e.target.tagName==="SELECT")R[i].v=+e.target.value;else R[i].q=e.target.value;save();$("#msg").textContent=""});

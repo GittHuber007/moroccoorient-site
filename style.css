@@ -51,6 +51,9 @@ input,select,textarea{width:100%;min-height:52px;padding:10px 14px;border:1px so
 #ok{min-height:1.6em;margin-top:14px}#ok a{font-weight:500}
 
 .glz{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2vw,32px);padding:clamp(56px,6vw,96px) var(--wide) 0}figure{margin:0}.glz img{aspect-ratio:1;object-fit:cover;border-radius:4px}figcaption{margin-top:12px;font-weight:500}
+.vid{position:relative;min-height:100%}.vid video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#vp{position:absolute;left:20px;bottom:20px;min-height:44px;padding:0 16px;border:0;border-radius:4px;background:rgba(23,37,31,.78);color:#fff}#vp .off,#vp.stop .on{display:none}#vp.stop .off{display:inline}
+.shop img{height:min(86svh,62vw);max-height:900px;object-fit:cover;object-position:50% 42%}
 .orig{padding-top:clamp(56px,6vw,96px)}.orig>img{height:min(78svh,55.8vw);max-height:820px;object-fit:cover;object-position:50% 60%}.top+.orig{padding-top:0;border-top:clamp(56px,6vw,96px) solid #fff}
 .orig .intro{padding:clamp(32px,3.6vw,56px) var(--wide) 0;align-items:start}
 .know{padding:clamp(60px,7vw,108px) var(--wide)}.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,3.4vw,56px);margin-top:clamp(26px,3vw,44px)}.three>div{border-top:1px solid var(--line);padding-top:20px}.three p{margin-top:8px;color:var(--soft);max-width:40ch}
@@ -70,6 +73,7 @@ footer{display:flex;justify-content:space-between;align-items:center;flex-wrap:w
  .part{grid-template-columns:minmax(0,1fr)}.part>img{min-height:0;height:auto;aspect-ratio:4/3}.part>div{padding-left:var(--gut)}
 }
 @media(max-width:900px){
+ .vid{min-height:0;aspect-ratio:4/5;max-height:82svh;width:100%}.shop img{height:auto;max-height:none;aspect-ratio:4/5}
  .top{grid-template-columns:minmax(0,1fr);min-height:0}.top>img{height:auto;aspect-ratio:4/3}.pan2{padding-left:var(--gut)}
  .grid{grid-template-columns:repeat(2,minmax(0,1fr))}.intro,.rq{grid-template-columns:minmax(0,1fr)}.three{grid-template-columns:minmax(0,1fr)}.three p{max-width:60ch}
  .oth>div{display:flex;overflow-x:auto;margin-inline:calc(-1*var(--gut));padding-inline:var(--gut);scroll-snap-type:x proximity}.oth a{flex:0 0 40%;scroll-snap-align:center}
